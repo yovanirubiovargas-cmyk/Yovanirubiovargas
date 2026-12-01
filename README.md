@@ -14,10 +14,6 @@
 - 🌍 Idiomas: **Español** (Nativo) | **Inglés** (A2)
 - 💬 Contáctame por correo en **[yovanirubiovargas@gmail.com](mailto:yovanirubiovargas@gmail.com)** o búscame en LinkedIn como **Yovani Vargas**
 
----
-
-### **Stack Tecnológico & Herramientas**
-
 <p align="center">
   <kbd>
     <kbd>Lenguajes de Programación</kbd>
@@ -59,8 +55,6 @@
 
 > **Redes & Infraestructura:** Configuración de redes con **Cisco Packet Tracer** (VLANs, ACLs, Subnetting, DHCP) y seguridad Zero-Trust en **Azure**.
 
----
-
 <h2 align="center"><u>Mis Estadísticas de GitHub</u></h2>
 <p align="center">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yovanirubiovargas-cmyk&layout=compact&theme=github_dark&langs_count=8">
@@ -70,7 +64,6 @@
   <img align="center" src="https://streak-stats.demolab.com?user=yovanirubiovargas-cmyk&theme=github-dark-blue">
 </p>
 
----
 <p align="center">
   <i>Actualizado en diciembre de 2026</i>
 </p>
